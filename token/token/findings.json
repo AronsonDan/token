@@ -1,0 +1,1504 @@
+{
+  "total_findings": 102,
+  "total_users_with_findings": 35,
+  "by_severity": {
+    "critical": 17,
+    "medium": 35,
+    "high": 50
+  },
+  "by_rule": {
+    "USER_HAS_ADMIN_POLICY": 17,
+    "PASSWORD_NOT_USED_RECENTLY": 14,
+    "MFA_NOT_ENABLED": 30,
+    "ACCESS_KEY_TOO_OLD": 20,
+    "USER_NEVER_LOGGED_IN": 21
+  },
+  "findings_by_user": [
+    {
+      "user_name": "gil-admin-test",
+      "total_findings": 4,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "gil-admin-test",
+          "description": "User gil-admin-test has 1 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "AdministratorAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AdministratorAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 1
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "gil-admin-test",
+          "description": "User gil-admin-test does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "gil-admin-test",
+          "description": "User gil-admin-test has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7U24ZVVM5",
+                "days_old": 166,
+                "created_date": "2025-04-22T08:02:22+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "gil-admin-test",
+          "description": "User gil-admin-test created 166 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 166,
+            "created_date": "2025-04-22T08:01:56+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "gili_onboarding",
+      "total_findings": 4,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "gili_onboarding",
+          "description": "User gili_onboarding has 1 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "AmazonEC2FullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AmazonEC2FullAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 1
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "gili_onboarding",
+          "description": "User gili_onboarding does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "gili_onboarding",
+          "description": "User gili_onboarding has 2 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7UUCU47FJ",
+                "days_old": 116,
+                "created_date": "2025-06-11T11:00:36+00:00"
+              },
+              {
+                "access_key_id": "AKIATOPRMNY7WADUUPW3",
+                "days_old": 116,
+                "created_date": "2025-06-11T11:14:38+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "gili_onboarding",
+          "description": "User gili_onboarding created 117 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 117,
+            "created_date": "2025-06-10T10:49:35+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "management-account-breakglass-user",
+      "total_findings": 4,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "management-account-breakglass-user",
+          "description": "User management-account-breakglass-user has 1 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "AdministratorAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AdministratorAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 1
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "management-account-breakglass-user",
+          "description": "User management-account-breakglass-user does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "management-account-breakglass-user",
+          "description": "User management-account-breakglass-user has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7UZ4LD2VK",
+                "days_old": 564,
+                "created_date": "2024-03-20T07:28:41+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "management-account-breakglass-user",
+          "description": "User management-account-breakglass-user created 564 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 564,
+            "created_date": "2024-03-20T07:28:17+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "Michael_S",
+      "total_findings": 4,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "Michael_S",
+          "description": "User Michael_S has 1 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "IAMFullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/IAMFullAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 1
+          }
+        },
+        {
+          "rule_name": "PASSWORD_NOT_USED_RECENTLY",
+          "severity": "medium",
+          "user_name": "Michael_S",
+          "description": "User Michael_S password not used in 115 days",
+          "metadata": {
+            "days_since_last_use": 115,
+            "threshold_days": 90,
+            "last_used": "2025-06-12T08:14:33+00:00"
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "Michael_S",
+          "description": "User Michael_S does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "Michael_S",
+          "description": "User Michael_S has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7TPJWQK67",
+                "days_old": 115,
+                "created_date": "2025-06-11T15:20:03+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "rsync-test-2",
+      "total_findings": 4,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "rsync-test-2",
+          "description": "User rsync-test-2 has 1 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "AmazonS3FullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AmazonS3FullAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 1
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "rsync-test-2",
+          "description": "User rsync-test-2 does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "rsync-test-2",
+          "description": "User rsync-test-2 has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY753Y7SYVZ",
+                "days_old": 460,
+                "created_date": "2024-07-02T08:18:30+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "rsync-test-2",
+          "description": "User rsync-test-2 created 460 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 460,
+            "created_date": "2024-07-02T08:18:16+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "rsync-test-user",
+      "total_findings": 4,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "rsync-test-user",
+          "description": "User rsync-test-user has 1 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "AmazonS3FullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AmazonS3FullAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 1
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "rsync-test-user",
+          "description": "User rsync-test-user does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "rsync-test-user",
+          "description": "User rsync-test-user has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7SVFI72FL",
+                "days_old": 460,
+                "created_date": "2024-07-02T08:16:35+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "rsync-test-user",
+          "description": "User rsync-test-user created 460 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 460,
+            "created_date": "2024-07-02T08:13:09+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "Sharon_Onboarding",
+      "total_findings": 4,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "Sharon_Onboarding",
+          "description": "User Sharon_Onboarding has 1 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "IAMFullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/IAMFullAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 1
+          }
+        },
+        {
+          "rule_name": "PASSWORD_NOT_USED_RECENTLY",
+          "severity": "medium",
+          "user_name": "Sharon_Onboarding",
+          "description": "User Sharon_Onboarding password not used in 425 days",
+          "metadata": {
+            "days_since_last_use": 425,
+            "threshold_days": 90,
+            "last_used": "2024-08-06T11:18:42+00:00"
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "Sharon_Onboarding",
+          "description": "User Sharon_Onboarding does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "Sharon_Onboarding",
+          "description": "User Sharon_Onboarding has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY73KBUQYPY",
+                "days_old": 424,
+                "created_date": "2024-08-07T11:59:39+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "snowflake-user",
+      "total_findings": 4,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "snowflake-user",
+          "description": "User snowflake-user has 1 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "AmazonS3FullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AmazonS3FullAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 1
+          }
+        },
+        {
+          "rule_name": "PASSWORD_NOT_USED_RECENTLY",
+          "severity": "medium",
+          "user_name": "snowflake-user",
+          "description": "User snowflake-user password not used in 592 days",
+          "metadata": {
+            "days_since_last_use": 592,
+            "threshold_days": 90,
+            "last_used": "2024-02-21T09:10:36+00:00"
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "snowflake-user",
+          "description": "User snowflake-user does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "snowflake-user",
+          "description": "User snowflake-user has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY73UUMB2XF",
+                "days_old": 592,
+                "created_date": "2024-02-21T10:07:15+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "terraform-test",
+      "total_findings": 4,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "terraform-test",
+          "description": "User terraform-test has 1 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "full_access_policy_for_testing",
+                "type": "inline",
+                "has_full_access": true
+              }
+            ],
+            "total_count": 1
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "terraform-test",
+          "description": "User terraform-test does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "terraform-test",
+          "description": "User terraform-test has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7W3ETAMPQ",
+                "days_old": 714,
+                "created_date": "2023-10-22T13:35:20+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "terraform-test",
+          "description": "User terraform-test created 714 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 714,
+            "created_date": "2023-10-22T13:35:01+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "Andrew_B",
+      "total_findings": 3,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "Andrew_B",
+          "description": "User Andrew_B has 1 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "IAMFullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/IAMFullAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 1
+          }
+        },
+        {
+          "rule_name": "PASSWORD_NOT_USED_RECENTLY",
+          "severity": "medium",
+          "user_name": "Andrew_B",
+          "description": "User Andrew_B password not used in 115 days",
+          "metadata": {
+            "days_since_last_use": 115,
+            "threshold_days": 90,
+            "last_used": "2025-06-11T15:11:50+00:00"
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "Andrew_B",
+          "description": "User Andrew_B does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "Aram-playground",
+      "total_findings": 3,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "Aram-playground",
+          "description": "User Aram-playground has 3 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "AmazonEC2FullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AmazonEC2FullAccess",
+                "type": "managed"
+              },
+              {
+                "policy_name": "AdministratorAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AdministratorAccess",
+                "type": "managed"
+              },
+              {
+                "policy_name": "AmazonS3FullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AmazonS3FullAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 3
+          }
+        },
+        {
+          "rule_name": "PASSWORD_NOT_USED_RECENTLY",
+          "severity": "medium",
+          "user_name": "Aram-playground",
+          "description": "User Aram-playground password not used in 186 days",
+          "metadata": {
+            "days_since_last_use": 186,
+            "threshold_days": 90,
+            "last_used": "2025-04-02T10:30:50+00:00"
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "Aram-playground",
+          "description": "User Aram-playground has 2 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7RAIF4ENZ",
+                "days_old": 390,
+                "created_date": "2024-09-09T15:03:01+00:00"
+              },
+              {
+                "access_key_id": "AKIATOPRMNY7VCHD4KUA",
+                "days_old": 186,
+                "created_date": "2025-04-02T10:31:44+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "candidate-user",
+      "total_findings": 3,
+      "findings": [
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "candidate-user",
+          "description": "User candidate-user does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "candidate-user",
+          "description": "User candidate-user has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7SBU3N66R",
+                "days_old": 109,
+                "created_date": "2025-06-18T06:45:19+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "candidate-user",
+          "description": "User candidate-user created 490 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 490,
+            "created_date": "2024-06-02T06:54:07+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "charles-admin",
+      "total_findings": 3,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "charles-admin",
+          "description": "User charles-admin has 2 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "IAMFullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/IAMFullAccess",
+                "type": "managed"
+              },
+              {
+                "policy_name": "PowerUserAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/PowerUserAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 2
+          }
+        },
+        {
+          "rule_name": "PASSWORD_NOT_USED_RECENTLY",
+          "severity": "medium",
+          "user_name": "charles-admin",
+          "description": "User charles-admin password not used in 567 days",
+          "metadata": {
+            "days_since_last_use": 567,
+            "threshold_days": 90,
+            "last_used": "2024-03-17T13:29:33+00:00"
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "charles-admin",
+          "description": "User charles-admin does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "ci-user",
+      "total_findings": 3,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "ci-user",
+          "description": "User ci-user has 2 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "AWSCodeBuildAdminAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AWSCodeBuildAdminAccess",
+                "type": "managed"
+              },
+              {
+                "policy_name": "AmazonS3FullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AmazonS3FullAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 2
+          }
+        },
+        {
+          "rule_name": "PASSWORD_NOT_USED_RECENTLY",
+          "severity": "medium",
+          "user_name": "ci-user",
+          "description": "User ci-user password not used in 648 days",
+          "metadata": {
+            "days_since_last_use": 648,
+            "threshold_days": 90,
+            "last_used": "2023-12-27T07:49:24+00:00"
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "ci-user",
+          "description": "User ci-user has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7TR4YVEWK",
+                "days_old": 668,
+                "created_date": "2023-12-07T12:36:09+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "dana",
+      "total_findings": 3,
+      "findings": [
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "dana",
+          "description": "User dana does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "dana",
+          "description": "User dana has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7XP4L2MBD",
+                "days_old": 117,
+                "created_date": "2025-06-10T12:45:58+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "dana",
+          "description": "User dana created 221 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 221,
+            "created_date": "2025-02-25T15:17:26+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "danz-bedrock-testing",
+      "total_findings": 3,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "danz-bedrock-testing",
+          "description": "User danz-bedrock-testing has 4 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "AdministratorAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AdministratorAccess",
+                "type": "managed"
+              },
+              {
+                "policy_name": "AmazonS3FullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AmazonS3FullAccess",
+                "type": "managed"
+              },
+              {
+                "policy_name": "AmazonBedrockFullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AmazonBedrockFullAccess",
+                "type": "managed"
+              },
+              {
+                "policy_name": "AWSLambda_FullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AWSLambda_FullAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 4
+          }
+        },
+        {
+          "rule_name": "PASSWORD_NOT_USED_RECENTLY",
+          "severity": "medium",
+          "user_name": "danz-bedrock-testing",
+          "description": "User danz-bedrock-testing password not used in 265 days",
+          "metadata": {
+            "days_since_last_use": 265,
+            "threshold_days": 90,
+            "last_used": "2025-01-13T13:58:22+00:00"
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "danz-bedrock-testing",
+          "description": "User danz-bedrock-testing does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "Gili-Sandbox",
+      "total_findings": 3,
+      "findings": [
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "Gili-Sandbox",
+          "description": "User Gili-Sandbox does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "Gili-Sandbox",
+          "description": "User Gili-Sandbox has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7S5X4BXWY",
+                "days_old": 117,
+                "created_date": "2025-06-10T11:37:09+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "Gili-Sandbox",
+          "description": "User Gili-Sandbox created 118 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 118,
+            "created_date": "2025-06-09T13:57:39+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "IdoG",
+      "total_findings": 3,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "IdoG",
+          "description": "User IdoG has 1 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "IAMAccessAnalyzerFullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/IAMAccessAnalyzerFullAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 1
+          }
+        },
+        {
+          "rule_name": "PASSWORD_NOT_USED_RECENTLY",
+          "severity": "medium",
+          "user_name": "IdoG",
+          "description": "User IdoG password not used in 363 days",
+          "metadata": {
+            "days_since_last_use": 363,
+            "threshold_days": 90,
+            "last_used": "2024-10-07T07:28:35+00:00"
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "IdoG",
+          "description": "User IdoG does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "IdoGOktaUser",
+      "total_findings": 3,
+      "findings": [
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "IdoGOktaUser",
+          "description": "User IdoGOktaUser does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "IdoGOktaUser",
+          "description": "User IdoGOktaUser has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7Z56JWWMD",
+                "days_old": 363,
+                "created_date": "2024-10-07T14:00:57+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "IdoGOktaUser",
+          "description": "User IdoGOktaUser created 363 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 363,
+            "created_date": "2024-10-07T13:58:41+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "JumpcloudIntegration",
+      "total_findings": 3,
+      "findings": [
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "JumpcloudIntegration",
+          "description": "User JumpcloudIntegration does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "JumpcloudIntegration",
+          "description": "User JumpcloudIntegration has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7RCP3XXFD",
+                "days_old": 816,
+                "created_date": "2023-07-12T13:36:34+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "JumpcloudIntegration",
+          "description": "User JumpcloudIntegration created 816 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 816,
+            "created_date": "2023-07-12T13:35:57+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "keren-sandbox-user",
+      "total_findings": 3,
+      "findings": [
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "keren-sandbox-user",
+          "description": "User keren-sandbox-user does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "keren-sandbox-user",
+          "description": "User keren-sandbox-user has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY73KFSBG5X",
+                "days_old": 517,
+                "created_date": "2024-05-06T08:21:03+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "keren-sandbox-user",
+          "description": "User keren-sandbox-user created 517 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 517,
+            "created_date": "2024-05-06T08:19:07+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "research-user",
+      "total_findings": 3,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "research-user",
+          "description": "User research-user has 1 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "DatabaseAdministrator",
+                "policy_arn": "arn:aws:iam::aws:policy/job-function/DatabaseAdministrator",
+                "type": "managed"
+              }
+            ],
+            "total_count": 1
+          }
+        },
+        {
+          "rule_name": "PASSWORD_NOT_USED_RECENTLY",
+          "severity": "medium",
+          "user_name": "research-user",
+          "description": "User research-user password not used in 634 days",
+          "metadata": {
+            "days_since_last_use": 634,
+            "threshold_days": 90,
+            "last_used": "2024-01-10T08:41:57+00:00"
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "research-user",
+          "description": "User research-user has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7XSGHNV5J",
+                "days_old": 558,
+                "created_date": "2024-03-25T18:53:31+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "TEST_USER_OFFBOARDED_TEST",
+      "total_findings": 3,
+      "findings": [
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "TEST_USER_OFFBOARDED_TEST",
+          "description": "User TEST_USER_OFFBOARDED_TEST does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "TEST_USER_OFFBOARDED_TEST",
+          "description": "User TEST_USER_OFFBOARDED_TEST has 1 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7SRTMQ3KR",
+                "days_old": 522,
+                "created_date": "2024-05-01T07:04:26+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "TEST_USER_OFFBOARDED_TEST",
+          "description": "User TEST_USER_OFFBOARDED_TEST created 522 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 522,
+            "created_date": "2024-05-01T07:03:35+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "Aramplay",
+      "total_findings": 2,
+      "findings": [
+        {
+          "rule_name": "PASSWORD_NOT_USED_RECENTLY",
+          "severity": "medium",
+          "user_name": "Aramplay",
+          "description": "User Aramplay password not used in 390 days",
+          "metadata": {
+            "days_since_last_use": 390,
+            "threshold_days": 90,
+            "last_used": "2024-09-09T14:26:02+00:00"
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "Aramplay",
+          "description": "User Aramplay does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "Aram_through_CLI",
+      "total_findings": 2,
+      "findings": [
+        {
+          "rule_name": "PASSWORD_NOT_USED_RECENTLY",
+          "severity": "medium",
+          "user_name": "Aram_through_CLI",
+          "description": "User Aram_through_CLI password not used in 186 days",
+          "metadata": {
+            "days_since_last_use": 186,
+            "threshold_days": 90,
+            "last_used": "2025-04-02T10:22:03+00:00"
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "Aram_through_CLI",
+          "description": "User Aram_through_CLI does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "cloudtrail-athena-querier",
+      "total_findings": 2,
+      "findings": [
+        {
+          "rule_name": "USER_HAS_ADMIN_POLICY",
+          "severity": "critical",
+          "user_name": "cloudtrail-athena-querier",
+          "description": "User cloudtrail-athena-querier has 1 administrator policy/policies directly attached",
+          "metadata": {
+            "admin_policies": [
+              {
+                "policy_name": "AmazonAthenaFullAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AmazonAthenaFullAccess",
+                "type": "managed"
+              }
+            ],
+            "total_count": 1
+          }
+        },
+        {
+          "rule_name": "PASSWORD_NOT_USED_RECENTLY",
+          "severity": "medium",
+          "user_name": "cloudtrail-athena-querier",
+          "description": "User cloudtrail-athena-querier password not used in 160 days",
+          "metadata": {
+            "days_since_last_use": 160,
+            "threshold_days": 90,
+            "last_used": "2025-04-28T06:04:39+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "iac-testing-least-privilege",
+      "total_findings": 2,
+      "findings": [
+        {
+          "rule_name": "PASSWORD_NOT_USED_RECENTLY",
+          "severity": "medium",
+          "user_name": "iac-testing-least-privilege",
+          "description": "User iac-testing-least-privilege password not used in 265 days",
+          "metadata": {
+            "days_since_last_use": 265,
+            "threshold_days": 90,
+            "last_used": "2025-01-13T13:57:12+00:00"
+          }
+        },
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "iac-testing-least-privilege",
+          "description": "User iac-testing-least-privilege does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "iam-user-with-group-network-policy",
+      "total_findings": 2,
+      "findings": [
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "iam-user-with-group-network-policy",
+          "description": "User iam-user-with-group-network-policy does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "iam-user-with-group-network-policy",
+          "description": "User iam-user-with-group-network-policy created 452 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 452,
+            "created_date": "2024-07-10T08:27:31+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "iam-user-with-inline-network-policy",
+      "total_findings": 2,
+      "findings": [
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "iam-user-with-inline-network-policy",
+          "description": "User iam-user-with-inline-network-policy does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "iam-user-with-inline-network-policy",
+          "description": "User iam-user-with-inline-network-policy created 452 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 452,
+            "created_date": "2024-07-10T08:24:20+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "IdoGplayaround",
+      "total_findings": 2,
+      "findings": [
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "IdoGplayaround",
+          "description": "User IdoGplayaround does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "IdoGplayaround",
+          "description": "User IdoGplayaround created 364 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 364,
+            "created_date": "2024-10-06T09:10:32+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "OktaSSOUser",
+      "total_findings": 2,
+      "findings": [
+        {
+          "rule_name": "ACCESS_KEY_TOO_OLD",
+          "severity": "high",
+          "user_name": "OktaSSOUser",
+          "description": "User OktaSSOUser has 2 access key(s) older than 90 days",
+          "metadata": {
+            "old_keys": [
+              {
+                "access_key_id": "AKIATOPRMNY7V6VEA45O",
+                "days_old": 760,
+                "created_date": "2023-09-05T15:31:36+00:00"
+              },
+              {
+                "access_key_id": "AKIATOPRMNY7QPQCUA2F",
+                "days_old": 746,
+                "created_date": "2023-09-19T15:14:41+00:00"
+              }
+            ],
+            "threshold_days": 90
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "OktaSSOUser",
+          "description": "User OktaSSOUser created 760 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 760,
+            "created_date": "2023-09-05T15:31:08+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "temp-employee",
+      "total_findings": 2,
+      "findings": [
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "temp-employee",
+          "description": "User temp-employee does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "temp-employee",
+          "description": "User temp-employee created 643 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 643,
+            "created_date": "2024-01-01T09:42:05+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "test-user",
+      "total_findings": 2,
+      "findings": [
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "test-user",
+          "description": "User test-user does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "test-user",
+          "description": "User test-user created 116 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 116,
+            "created_date": "2025-06-11T11:43:50+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "test-user-gili",
+      "total_findings": 2,
+      "findings": [
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "test-user-gili",
+          "description": "User test-user-gili does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "test-user-gili",
+          "description": "User test-user-gili created 116 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 116,
+            "created_date": "2025-06-11T11:44:00+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "user_name": "yuval-test",
+      "total_findings": 2,
+      "findings": [
+        {
+          "rule_name": "MFA_NOT_ENABLED",
+          "severity": "high",
+          "user_name": "yuval-test",
+          "description": "User yuval-test does not have MFA enabled",
+          "metadata": {
+            "mfa_device_count": 0
+          }
+        },
+        {
+          "rule_name": "USER_NEVER_LOGGED_IN",
+          "severity": "medium",
+          "user_name": "yuval-test",
+          "description": "User yuval-test created 209 days ago but has never logged in",
+          "metadata": {
+            "days_since_creation": 209,
+            "created_date": "2025-03-09T14:44:14+00:00"
+          }
+        }
+      ]
+    }
+  ]
+}
